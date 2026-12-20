@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Shamela Link logo">
+  <!-- Emerald badge with ~10% transparent outer padding -->
+  <rect x="13" y="13" width="102" height="102" rx="22" fill="#0F5132"/>
+  <rect x="18" y="18" width="92" height="92" rx="18" fill="none" stroke="#D4AF37" stroke-width="2" stroke-opacity="0.9"/>
+
+  <!-- 8-point Islamic geometric star accent above book spine -->
+  <g transform="translate(64 38)">
+    <rect x="-8.5" y="-8.5" width="17" height="17" rx="1.5" fill="#D4AF37"/>
+    <rect x="-8.5" y="-8.5" width="17" height="17" rx="1.5" fill="#D4AF37" transform="rotate(45)"/>
+    <circle cx="0" cy="0" r="3.4" fill="#0F5132"/>
+  </g>
+
+  <!-- Open classical manuscript / book -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Book cover base -->
+    <path d="M29 88 C41 85, 53 86, 64 92 C75 86, 87 85, 99 88 L99 93 C87 90, 75 91, 64 97 C53 91, 41 90, 29 93 Z" fill="#D4AF37"/>
+    <!-- Left page -->
+    <path d="M64 59 C54 54, 41 53, 30 56 L30 86 C41 83, 54 84, 64 90 Z" fill="#FAF6EE" stroke="#E5D5AE" stroke-width="1.2"/>
+    <!-- Right page -->
+    <path d="M64 59 C74 54, 87 53, 98 56 L98 86 C87 83, 74 84, 64 90 Z" fill="#F2EBDC" stroke="#E5D5AE" stroke-width="1.2"/>
+    <!-- Center spine shadow line -->
+    <line x1="64" y1="59" x2="64" y2="90" stroke="#0F5132" stroke-width="1.8" stroke-opacity="0.45"/>
+    <!-- Stylized Arabic-inspired text lines (left page) -->
+    <path d="M38 64 C44 62.5, 50 62.8, 56 64.5" stroke="#0F5132" stroke-width="2.1" stroke-opacity="0.82"/>
+    <path d="M38 70.5 C44 69, 50 69.3, 56 71" stroke="#0F5132" stroke-width="2.1" stroke-opacity="0.65"/>
+    <path d="M38 77 C44 75.5, 49 75.8, 54 77.2" stroke="#0F5132" stroke-width="2.1" stroke-opacity="0.5"/>
+    <!-- Stylized Arabic-inspired text lines (right page) -->
+    <path d="M72 64.5 C78 62.8, 84 62.5, 90 64" stroke="#0F5132" stroke-width="2.1" stroke-opacity="0.82"/>
+    <path d="M72 71 C78 69.3, 84 69, 90 70.5" stroke="#0F5132" stroke-width="2.1" stroke-opacity="0.65"/>
+    <path d="M74 77.2 C79 75.8, 84 75.5, 90 77" stroke="#0F5132" stroke-width="2.1" stroke-opacity="0.5"/>
+  </g>
+</svg>

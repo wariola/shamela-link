@@ -1,0 +1,13 @@
+description = "Compare positions of the four Sunni madhhabs (Hanafi, Maliki, Shafi'i, Hanbali) using Shamela Link."
+prompt = """
+Activate the `shamela-fiqh-compare` workflow and survey the four Sunni madhhabs using the connected Shamela Link MCP server (`shamela`):
+
+Fiqh Issue: {{args}}
+
+Requirements:
+1. Translate the issue into classical Arabic fiqh terminology and chapter headings.
+2. Check corpus coverage across Hanafi, Maliki, Shafi'i, and Hanbali manuals first.
+3. Scan consensus (*ijma'*) and disagreement (*khilaf*) expressions where supported, then read primary *mu'tamad* passages in full context.
+4. Present a 4-row comparison table covering ALL four madhhabs (Hanafi, Maliki, Shafi'i, Hanbali), explicitly distinguishing "not found in checked books" from "no relied-upon manual available on the server."
+5. Keep key Arabic quotations verbatim, separate *matn* from *hashiyah*, state pagination type (printed vs. Shamela auto), and refrain from issuing a personal *fatwa* or *tarjih*.
+"""

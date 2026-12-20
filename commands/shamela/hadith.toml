@@ -1,0 +1,13 @@
+description = "Trace a hadith (takhrij) across primary collections and gather attributed scholarly gradings via Shamela Link."
+prompt = """
+Activate the `shamela-hadith-takhrij` workflow and perform *takhrij* using the connected Shamela Link MCP server (`shamela`):
+
+Hadith / Narration: {{args}}
+
+Requirements:
+1. Search distinctive Arabic phrases and variant wordings across primary hadith collections.
+2. List the collections recording the narration with book/chapter/hadith numbering (and Shamela hadith ID if returned).
+3. Open and read full *isnad* and *matn* passages from the primary sources — do not rely on snippets alone.
+4. Collect scholarly gradings (*hukm*) strictly attributed to named scholars from classical *shuruh* / *takhrij* / *'ilal* works or modern editors. Never assign your own grading.
+5. Clearly distinguish author text (*matn*) from modern editor footnotes (*hashiyah*), note printed vs. Shamela auto-pagination, and state any collections not covered on the server.
+"""

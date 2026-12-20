@@ -1,0 +1,11 @@
+{
+  "name": "shamela-link",
+  "version": "1.0.0",
+  "description": "Search, read, and cite 8,500+ classical Arabic and Islamic heritage books from Maktabah Shamela via Shamela Link MCP.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "shamela": {
+      "httpUrl": "https://shamela.link/mcp"
+    }
+  }
+}

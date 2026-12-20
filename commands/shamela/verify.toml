@@ -1,0 +1,13 @@
+description = "Verify a classical Arabic quotation and its claimed book/page attribution using Shamela Link."
+prompt = """
+Activate the `shamela-verify-quote` workflow and verify the following quotation or citation using the connected Shamela Link MCP server (`shamela`):
+
+Claim to Verify: {{args}}
+
+Requirements:
+1. Parse the quoted text, claimed author, book title, volume, page, and edition.
+2. Locate the book and check whether the cited page matches printed-edition pagination or Shamela automatic numbering.
+3. Run exact quote verification (when available) and read the full page and adjacent context.
+4. Assign exactly one verdict: **Exact match (*matn*)**, **Partial / variant wording** (showing exact differences), **Footnote / editor note only (*hashiyah*)**, **Found elsewhere (misattributed or wrong citation)**, or **Not found in installed edition**.
+5. Provide a side-by-side comparison of claimed vs. verbatim source text, verified citation details, and any edition-mismatch caveat.
+"""

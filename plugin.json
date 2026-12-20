@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "shamela-link",
+  "displayName": "Shamela Link",
+  "version": "1.0.0",
+  "description": "Search, read, and cite 8,500+ classical Arabic and Islamic heritage books from Maktabah Shamela via Shamela Link with citation verification.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Trace the hadith «إنما الأعمال بالنيات» across the primary collections with book, volume, and page citations.",
+    "Compare what the four Sunni madhhabs hold on zakat for personal gold jewelry, citing classical fiqh texts.",
+    "Gather classical tafsir commentary on Surah Al-Baqarah 2:255 (Ayat al-Kursi) with exact volume and page citations."
+  ],
+  "author": {
+    "name": "wariola",
+    "url": "https://github.com/wariola"
+  },
+  "homepage": "https://shamela.link/en/guide",
+  "repository": "https://github.com/wariola/shamela-link",
+  "license": "MIT",
+  "keywords": [
+    "shamela",
+    "maktabah-shamela",
+    "islamic-studies",
+    "arabic",
+    "fiqh",
+    "hadith",
+    "tafsir",
+    "research",
+    "citations"
+  ]
+}

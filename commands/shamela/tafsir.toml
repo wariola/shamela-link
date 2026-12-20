@@ -1,0 +1,13 @@
+description = "Compare classical tafsir commentary on a Quranic verse using Shamela Link MCP."
+prompt = """
+Activate the `shamela-tafsir-compare` workflow and compare classical exegesis (*tafsir*) using the connected Shamela Link MCP server (`shamela`):
+
+Quranic Verse / Topic: {{args}}
+
+Requirements:
+1. Retrieve and display the exact Arabic ayah text and surah:ayah reference.
+2. Check which classical tafsir works are installed and indexed for this verse on the server.
+3. Read commentary passages in full context from major available *mufassirun* (covering linguistic meaning, *asbab al-nuzul* / narrations, and legal/rhetorical points).
+4. Present a structured comparison table plus verbatim Arabic excerpts, explicitly separating *mufassir* main text (*matn*) from editor footnotes (*hashiyah*).
+5. State pagination type (printed edition vs. Shamela auto), avoid issuing personal fatwas or self-grading narrations, and note any absent or unindexed tafsirs.
+"""

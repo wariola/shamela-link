@@ -1,0 +1,13 @@
+description = "Search Maktabah Shamela via Shamela Link MCP with Arabic-first queries and verified citations."
+prompt = """
+Activate the `shamela-research` workflow and research the following question using the connected Shamela Link MCP server (`shamela`):
+
+Query: {{args}}
+
+Requirements:
+1. Formulate targeted Arabic search queries (phrases, roots, and/or booleans) even if the question is written in another language.
+2. Open and read the actual source pages before quoting or summarizing — do not rely on search snippets alone.
+3. Explicitly separate the classical author's main text (*matn*) from modern editor footnotes (*hashiyah*).
+4. Provide verified citations (book title, author, volume, page, and whether pagination is printed-edition or Shamela automatic numbering). Never invent missing edition details.
+5. Do not issue independent fatwas or self-grade hadith. Report positions with clear scholarly attribution and state corpus coverage limitations if results are absent.
+"""
